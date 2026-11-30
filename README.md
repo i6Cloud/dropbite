@@ -1,17 +1,18 @@
-# dropbite
+# DropBite – Food & Beverage Order
 
-A new Flutter project.
+DropBite adalah aplikasi pemesanan makanan dan minuman berbasis mobile yang dibuat menggunakan Flutter.
 
-## Getting Started
+## Fitur
+- Pencarian menu makanan dan minuman.
+- Filter berdasarkan kategori.
+- Favorite menu.
+- Menambahkan produk ke keranjang.
+- Tampilan daftar menu dengan gambar dan harga.
 
-This project is a starting point for a Flutter application.
+## Teknologi
+- Flutter
+- Dart
+- Visual Studio Code
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Data
+Menggunakan data dummy tanpa API maupun database.
