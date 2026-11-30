@@ -13,6 +13,3 @@ DropBite adalah aplikasi pemesanan makanan dan minuman berbasis mobile yang dibu
 - Flutter
 - Dart
 - Visual Studio Code
-
-## Data
-Menggunakan data dummy tanpa API maupun database.
